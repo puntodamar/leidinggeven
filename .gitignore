@@ -1,0 +1,40 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore the build/dist directory (compiled Tailwind CSS, etc.)
+dist/
+
+# Ignore npm logs
+npm-debug.log
+yarn-error.log
+
+# Ignore environment files (for local development)
+.env
+.env.local
+.env.*.local
+
+# Ignore OS-specific files
+.DS_Store         # macOS system file
+Thumbs.db         # Windows system file
+
+# Ignore WordPress core files (you should not be modifying these)
+wp-admin/
+wp-includes/
+
+# Ignore local WordPress configuration files
+wp-config.php
+
+# Ignore temporary files
+*.swp
+*.swo
+
+# Ignore all compiled CSS files
+*.css
+
+# Ignore composer lock file and vendor directory (if you're using Composer)
+composer.lock
+/vendor/
+
+
+# Ignore PHP error logs
+*.log
