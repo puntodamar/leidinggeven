@@ -38,3 +38,4 @@ composer.lock
 
 # Ignore PHP error logs
 *.log
+.idea/
